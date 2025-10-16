@@ -38,6 +38,7 @@ Here are some cute poodle puppies:
 ![image](https://www.bing.com/th/id/OIP.vpEcupW-i5hfQi7_FP29DQHaGb?w=243&h=211&c=8&rs=1&qlt=90&o=6&cb=12&pid=3.1&rm=2)
 
 And here is a Boeing 727 Trijet:
+
 ![image](https://th.bing.com/th/id/OIP.vaGCrsU-OICt_li6KYvSxwHaFJ?w=245&h=180&c=7&r=0&o=7&cb=12&pid=1.7&rm=3)
 
 Website:
