@@ -48,4 +48,4 @@ Email:
 [testmail@mail.com](mailto:testmail@mail.com)
 
 Here's how to add a text file:
-! [ image ] ( textfile link from github repo ) - remove intervals
+![textfile.txt](https://github.com/desertedClub/WikiManual/blob/main/textfile.txt)
