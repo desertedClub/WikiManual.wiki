@@ -30,6 +30,13 @@ This is the table:
 | row3 | value2 | value3 | ... |
 | row4 | value2 || ... |
 
+This is the video:
+### INSANE BOEING 727 TAKEOFF
+<div align="left">
+<a href="https://youtu.be/lSD72fobIF8?si=sCeQ6st9RdRsmJBW">
+<img src="https://i.ytimg.com/vi/lSD72fobIF8/hq720.jpg?sqp=-oaymwEnCNAFEJQDSFryq4qpAxkIARUAAIhCGAHYAQHiAQoIGBACGAY4AUAB&rs=AOn4CLCROIPgdxOheCwK3N5hVZNAKB9UUw" style="width: 30px;">
+</div>
+
 # Topic 3
 ## Topic 3 Subtitle
 
@@ -48,4 +55,4 @@ Email:
 [testmail@mail.com](mailto:testmail@mail.com)
 
 Here's how to add a text file:
-![textfile.txt](https://github.com/desertedClub/WikiManual/blob/main/textfile.txt)
+[textfile.txt](https://github.com/desertedClub/WikiManual/blob/main/textfile.txt)
