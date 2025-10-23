@@ -91,7 +91,7 @@ To <ins>underline text</ins>, use opening and closing 'ins' html tags.
 ## Sub- and superscript text
 To <sub>subscript</sub> and <sup>superscript</sup> text, use opening and closing 'sub' or sup' html tags, respectively.
 ## Using mixed formatting
-To make text _**italic+bold**_, use bold[] and italic[] tags.<br>
-To make text <ins>**bold+underlined**</ins>, respective bold tags[] opening and closing tags[] before and after the text.<br>
-To make text <ins>_italic+underlined_</ins>, use italic[] and respective opening and closing tags[] before and after the text.<br>
-To make text that is <ins>_**bold+italic+underlined**_</ins>, use italic[] and bold[] tags before after the text, with opening and closing tags respectively.
+To make text _**italic+bold**_, use bold[5.1.] and italic[5.2.] tags.<br>
+To make text <ins>**bold+underlined**</ins>, respective bold tags[5.1.] opening and closing tags[5.3.] before and after the text.<br>
+To make text <ins>_italic+underlined_</ins>, use italic[5.2.] and respective opening and closing tags[5.3.] before and after the text.<br>
+To make text that is <ins>_**bold+italic+underlined**_</ins>, use italic[5.2.] and bold[5.1.] tags before after the text, with opening and closing tags[5.3.] respectively.
