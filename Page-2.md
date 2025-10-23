@@ -9,6 +9,8 @@
 >2.1. [Topic 2 Subtitle](#Topic-2-Subtitle)
 3. [Topic 3](#Topic-3)
 >3.1. [Topic 3 Subtitle](#Topic-3-Subtitle)
+4. [Topic 4](#Topic-4)
+>4.1. [Topic 4 Subtitle](#Topic-4-Subtitle)
 
 # Topic 1
 ## Topic 1 Subtitle
@@ -56,3 +58,12 @@ Email:
 
 Here's how to add a text file:
 [textfile.txt](https://github.com/desertedClub/WikiManual/blob/main/textfile.txt)
+
+# Topic 4
+# Topic 4 Subtitle
+**Here is some bold text.**<br>
+_Here is some italic text._<br>
+_**Here is some text that is both bold and italic.**_<br>
+Here is some partially **bold** and partially _italic_ text.<br>
+<ins>Here is some underlined text.</ins><br>
+Here is <sub>subscript text</sub> and <sup>superscript text</sup>
